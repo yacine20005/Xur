@@ -25,7 +25,6 @@
   - **Master Cybersécurité & Sciences des Données (CSSD)** — Université Paris 8 (Sept. 2026 – Août 2028), après sa Licence Informatique & Mathématiques à l'Université Gustave Eiffel (2023–2026).
   - **Ingénieur DevOps & Cloud Automation (Apprentissage)** chez **Orange** — Direction Technique (DTOF), Division Cloud Platforms (Sept. 2026 – Août 2028).
   - **Freelance Web Engineer** depuis Juin 2023.
-- **Philosophie :** *« Transforme le café ☕ en code (et parfois en bugs). »* Polyvalent par curiosité : aussi à l'aise en C bas-niveau (allocateur mémoire, compilateurs, analyse mémoire) que sur des apps web/mobile modernes (Next.js, React Native/Expo), la Data Science/ML (PySpark, CatBoost, PyTorch, scikit-learn), l'optimisation interne PostgreSQL et le DevOps/Cloud/Sécurité.
 - **Contacts & Liens officiels :**
   - **Email direct :** [ya.hamadouche@gmail.com](mailto:ya.hamadouche@gmail.com)
   - **GitHub :** [github.com/yacine20005](https://github.com/yacine20005) (33 dépôts publics)
